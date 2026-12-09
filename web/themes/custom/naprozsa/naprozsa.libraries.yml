@@ -4,6 +4,7 @@ global:
       css/naprozsa.css: {}
   js:
     js/property-preview.js: {}
+
   dependencies:
     - core/drupal
     - core/once

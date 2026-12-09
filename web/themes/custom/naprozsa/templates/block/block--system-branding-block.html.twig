@@ -5,7 +5,7 @@
   {% endif %}
   {% if site_name or site_slogan %}
     <div class="header__name-and-slogan">
-      {% if site_name %}<div class="header__site-name"><a class="header__site-link" href="{{ path('<front>') }}" rel="home">{{ site_name }}</a></div>{% endif %}
+      {% if site_name %}<div class="header__site-name"><span class="header__site-link">{{ site_name }}</span></div>{% endif %}
       <div class="header__site-slogan">{{ site_slogan ?: 'Karnyújtásnyira a Dunától!'|t }}</div>
     </div>
   {% endif %}
