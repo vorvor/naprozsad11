@@ -1,4 +1,7 @@
 <section id="kapcsolat" class="front-section front-contact">
+  {% if naprozsa_logo %}
+    <div class="front-contact__logo"><img src="{{ naprozsa_logo }}" alt=""></div>
+  {% endif %}
   {% if page.front_contact %}
     {{ page.front_contact }}
   {% else %}
