@@ -67,6 +67,12 @@ ul { margin-block: .5em; }
 .node-flat .field--name-field-images { margin-top: 0; margin-bottom: 2rem; }
 .node-flat .field--name-field-map img { display: block; width: 100%; height: auto; }
 .node-flat .field--name-field-attachments .field__item { margin-block: .2rem; }
+.node-flat .field--type-text-long a { color: #075994; font-weight: 600; text-decoration-thickness: .08em; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.node-flat .field--type-text-long a:hover { color: #003e6b; text-decoration-thickness: .14em; }
+.node-flat .map-anchor, .node-flat .field--name-field-attachments a { display: inline-flex; align-items: center; gap: .55em; max-width: 100%; padding: .5em .85em; border: 1px solid #b9d7e8; border-radius: 6px; color: #075994; background: #f0f8fc; font-size: 1rem; font-weight: 700; line-height: 1.4; text-decoration: none; overflow-wrap: anywhere; }
+.node-flat .map-anchor::before { content: '↓'; flex: none; }
+.node-flat .field--name-field-attachments a::before { content: '↓'; flex: none; }
+.node-flat .map-anchor:hover, .node-flat .field--name-field-attachments a:hover { border-color: #075994; color: #fff; background: #075994; }
 .flat-page__main { padding: 3rem 0 1rem; }
 
 .flat-map { scroll-margin-top: 1rem; }
